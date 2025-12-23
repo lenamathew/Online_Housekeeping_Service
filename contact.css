@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+  }
+  
+  .wholeContainer {
+    height: 100vh;
+    width: 100%;
+  
+  }
+  
+  .header {
+  
+    height: 8em;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+  }
+  
+  .headerLeftSide {
+  
+    height: 10em;
+    width: 25em;
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo {
+    margin-left: 10px;
+    margin-bottom: 10px;
+    height: 8em;
+    width: 8em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .name {
+    font-family: Georgia;
+    font-size: 40px;
+    color: black;
+    height: 10em;
+    width: 50em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 2px 2px 4px;
+  
+  }
+  
+  .headerRightSide {
+    color: black;
+    display: flex;
+    justify-content: space-evenly;
+    font-family: Georgia;
+    height: 10em;
+    font-size: 20;
+    width: 60em;
+    align-items: center;
+  }
+  
+  a {
+    color: black;
+    text-decoration: none;
+  }
+  
+  a:active {
+    color: yellow;
+  }
+  
+  a a:hover {
+    color: navy;
+  }
+  
+  social {
+    font-size: 3em;
+    color: white;
+    margin-top: 50px;
+    object-fit: cover property;
+    display: flex;
+    align-items: center;
+  
+  }
+  
+  .bodybg img {
+    width: 100%;
+    height: 620px;
+  }
+  
+  
+  .social i {
+    margin-right: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+  }
+  
+  
+  .social i:hover {
+    font-size: 4rem;
+  }
+  
+  
+  .phone:hover {
+    color: #dd2a7b;
+  }
+  
+  .email:hover {
+    color: #1da1f2;
+  }
+  
+  
+  footer {
+    background-color: rgb(9, 65, 105);
+    color: #fff;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .footer-section {
+    margin-bottom: 20px;
+  }
+  
+  .footer-section h3,
+  .footer-section h4 {
+    margin-bottom: 10px;
+  }
+  
+  .footer-links a {
+    color: #ffcc00;
+    text-decoration: none;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-section p {
+    margin: 5px 0;
+  }
+  
+  .footer-section a {
+    color: #ffcc00;
+    text-decoration: none;
+  }
+  
+  .footer-section a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-bottom {
+    margin-top: 20px 0;
+  }
+  
+  .footer-bottom p {
+    margin: 5px 0;
+  }
+  
+  .footer-bottom a {
+    color: #ffcc00;
+    text-decoration: none;
+  }
+  
+  .footer-bottom a:hover {
+    text-decoration: underline;
+  }
+  
+  hr {
+    border: none;
+    border-top: 1px solid white;
+    margin: 10px 0;
+  }
+  
+  .bodybg {
+    position: relative;
+    width: 100%;
+    /* Set as needed */
+    max-width: 600px;
+    /* Limit max width if desired */
+  }
+  
+  .bodybg img {
+    display: block;
+    width: 95em;
+    height: 45em;
+  }
+  
+  .bodybg .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 95em;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    /* Light dark overlay */
+    z-index: 1;
+    /* Ensure overlay is above the image */
+  }
+  
+  .bodybg .social {
+    position: absolute;
+    bottom: 10px;
+    /* Adjust positioning */
+    left: 10px;
+    z-index: 2;
+    /* Ensure social icons are above the overlay */
+  }
+  
+  .bodybg .social a,
+  .bodybg .social i {
+    color: white;
+    /* Set icon color */
+    font-size: 24px;
+    /* Set icon size */
+    margin-right: 10px;
+    /* Spacing between icons */
+    text-decoration: none;
+    /* Remove underline */
+  }
+  
+  #feelings {
+    margin-bottom: 1em;
+    width: 20em;
+    margin-left: 6em;
+    font-size: 60px;
+    color: white;
+  }
+  
+  .bx-envelope {
+    margin-bottom: 2em;
+    margin-left: 20em;
+  }
+  
+  .bx-phone {
+    margin-bottom: 15em;
+    margin-left: 20em;
+  }

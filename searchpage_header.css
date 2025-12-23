@@ -1,0 +1,113 @@
+    /* General reset for layout consistency */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Body styling to avoid any unexpected space at the top */
+    body {
+        margin-top: 0; /* Ensure no top margin */
+    }
+
+    /* Header Styling */
+    .header {
+        position: fixed; /* Fix the header to the top of the page */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 8em;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: white; /* White background for header */
+        color: #333;
+        z-index: 1000; /* Ensure header stays above other content */
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow for depth */
+    }
+
+    /* Link styles */
+    .header a {
+        color: black; /* Links in header are black */
+        text-decoration: none; /* Remove underline */
+        font-family: 'Georgia', serif; /* Font for links in header */
+        font-size: 18px;
+    }
+
+    .header a:hover {
+        color: #555; /* Slightly darken the link color on hover */
+    }
+
+    /* Header left section (Logo and Name) */
+    .headerLeftSide {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding-left: 20px;
+    }
+
+    .logo img {
+        height: 90px;
+        width: 90px;
+    }
+
+    .name {
+        font-family: 'Georgia', serif;
+        font-size: 40px;
+        color: black;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1); /* Light text shadow */
+        margin-left: 10px;
+    }
+
+    /* Header right section (Navigation Links) */
+    .headerRightSide {
+        display: flex;
+        justify-content: space-evenly;
+        font-family: 'Georgia', serif;
+        font-size: 16px;
+        width: auto;  /* Allow the right section to adjust based on content */
+        padding-right: 20px;
+        white-space: nowrap; /* Prevent the links from wrapping onto multiple lines */
+    }
+
+    /* Each navigation link block */
+    .headerRightSide div {
+        margin: 0 10px;
+    }
+
+    /* Search bar styling */
+    .search_bar form {
+        display: flex;
+        align-items: center;
+    }
+
+    .search_bar input {
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 20px;
+        width: 200px;
+        font-size: 16px;
+    }
+
+    .search_bar button {
+        background-color: #ffcc00;
+        border: none;
+        padding: 10px;
+        margin-left: 10px;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+
+    .search_bar button:hover {
+        background-color: #ff9900; /* Change color on hover */
+    }
+
+    /* Add padding-top to the body content so it doesn't get hidden behind the fixed header */
+    body {
+        padding-top: 8em; /* Same as header height */
+    }
+
+    /* Optional: Make sure the home link works properly */
+    .home a {
+        padding-left: 0; /* Prevent left margin from interfering with alignment */
+    }

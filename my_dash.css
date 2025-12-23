@@ -1,0 +1,156 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body, html {
+    height: 100%;
+    background-color: #f4f6f9;
+}
+
+/* Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #34495E;
+    color: white;
+    padding: 15px 20px;
+}
+
+.headerLeftSide {
+    display: flex;
+    align-items: center;
+}
+
+.headerLeftSide .logo img {
+    margin-right: 10px;
+}
+
+.headerLeftSide .name {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.headerRightSide .admin-profile {
+    display: flex;
+    align-items: center;
+}
+
+.headerRightSide .admin-profile .admin-name {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.headerRightSide .admin-profile .profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #2C3E50;
+    color: white;
+    padding: 20px;
+    height: calc(100vh - 70px);
+    position: fixed;
+    top: 121px;
+    left: 0;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    font-size: 1.5em;
+    text-align: center;
+    margin-bottom: 20px ;
+    font-weight: bold;
+}
+
+.sidebar-item {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.sidebar-item > a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.sidebar-item > a:hover {
+    background-color: #34495E;
+}
+
+.sidebar-item i {
+    margin-right: 10px;
+}
+
+/* Dropdown */
+.dropdown {
+    display: none;
+    flex-direction: column;
+    padding-left: 20px;
+    padding-top: 5px;
+}
+
+.dropdown a {
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.dropdown a:hover {
+    background-color: #3B5998;
+}
+
+.show {
+    display: flex;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 270px;
+    padding: 30px;
+}
+
+.main-content h1 {
+    font-size: 2em;
+    color: #34495E;
+    margin-bottom: 20px;
+}
+
+.main-content p {
+    font-size: 1.2em;
+    color: #555;
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+}

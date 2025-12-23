@@ -1,0 +1,42 @@
+<?php
+// Database connection
+$host = 'localhost';
+$user = 'root';
+$password = '';
+$dbname = 'project_work';
+$conn = new mysqli($host, $user, $password, $dbname);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+// Fetch all services from the database
+$query = "SELECT * FROM servicecategory";
+$result = $conn->query($query);
+
+if ($result->num_rows > 0) {
+    while ($service = $result->fetch_assoc()) {
+        echo "<div>";
+        echo "<h2>" . $service['service_name'] . "</h2>";
+        echo "<p>" . $service['description'] . "</p>";
+        echo "<p>Price: $" . $service['price'] . "</p>";
+        echo "<form action='cart.php' method='POST'>
+                <input type='hidden' name='service_id' value='" . $service['id'] . "' />
+                <label for='schedule_date'>Schedule Date:</label>
+                <input type='date' name='schedule_date' required />
+                <label for='schedule_time'>Schedule Time:</label>
+                <input type='time' name='schedule_time' required />
+                <label for='quantity'>Hours:</label>
+                <input type='number' name='quantity' value='1' min='1' required />
+                <label for='special_instructions'>Special Instructions:</label>
+                <textarea name='special_instructions'></textarea>
+                <button type='submit'>Add to Cart</button>
+              </form>";
+        echo "</div>";
+    }
+} else {
+    echo "No services available.";
+}
+
+$conn->close();
+?>

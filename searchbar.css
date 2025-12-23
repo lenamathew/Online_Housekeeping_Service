@@ -1,0 +1,72 @@
+
+body {
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    width: 100%;
+    background: #8c52ff;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color:black; /* Set a background color to see the header clearly */
+    color: white;
+}
+.headerLeftSide {
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    height: 60px; /* Adjust the size of the logo if needed */
+}
+.name {
+    font-size: 24px;
+    margin-left: 10px;
+    color: white;
+}
+.headerRightSide {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Space between the links */
+}
+.headerRightSide a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 5px 10px;
+}
+.search_bar {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 200px;
+}
+form {
+    display: flex;
+    width: 100%;
+    height: 40px;
+    background: white;
+    border-radius: 25px;
+    padding: 5px;
+    border: 2px solid #8c52ff;
+}
+input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 25px;
+    padding: 0 15px;
+    outline: none;
+}
+button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+.fa {
+    color: #8c52ff;
+    font-size: 1.2em;
+    padding-right: 10px;
+}

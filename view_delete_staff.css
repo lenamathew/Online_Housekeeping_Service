@@ -1,0 +1,208 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body and HTML Styles */
+body, html {
+    height: 100%;
+    background-color: #f4f6f9;
+}
+
+/* Header Styles */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #34495E;
+    color: white;
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    height: 70px;
+}
+
+.headerLeftSide {
+    display: flex;
+    align-items: center;
+}
+
+.headerLeftSide .logo img {
+    height: 60px;
+    margin-right: 15px;
+}
+
+.headerLeftSide .name {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.headerRightSide .admin-profile {
+    display: flex;
+    align-items: center;
+}
+
+.headerRightSide .admin-profile .admin-name {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.headerRightSide .admin-profile .profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 250px;
+    background-color: #2C3E50;
+    color: white;
+    position: fixed;
+    top: 70px; /* Sidebar starts below the header */
+    left: 0;
+    height: calc(100vh - 70px); /* Sidebar takes full height minus the header */
+    padding: 20px;
+    z-index: 999;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    font-size: 1.5em;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.sidebar-item {
+    margin-bottom: 15px;
+}
+
+.sidebar-item > a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.sidebar-item > a:hover {
+    background-color: #34495E;
+}
+
+.sidebar-item i {
+    margin-right: 10px;
+}
+
+/* Dropdown Menu */
+.dropdown {
+    display: none;
+    flex-direction: column;
+    padding-left: 20px;
+    padding-top: 5px;
+}
+
+.dropdown a {
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.dropdown a:hover {
+    background-color: #3B5998;
+}
+
+.show {
+    display: flex;
+}
+
+/* Main Content Section */
+.container {
+    margin-left: 270px; /* Space for sidebar */
+    padding: 30px;
+    margin-top: 70px; /* Ensure content starts below the header */
+}
+
+.container h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #34495E;
+}
+
+.container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.container table th,
+.container table td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.container table th {
+    background-color: #34495E;
+    color: white;
+}
+
+.container form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+}
+
+.container form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.container form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.container form button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.container form button:hover {
+    background-color: blue;
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .container {
+        margin-left: 0;
+        padding: 20px;
+    }
+}

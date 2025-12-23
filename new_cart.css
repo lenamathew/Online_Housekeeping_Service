@@ -1,0 +1,174 @@
+/* General body and page setup */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header styling */
+.header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.header nav {
+    margin-top: 10px;
+}
+
+.header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+.header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Cart Container */
+.cart-container {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Cart Item Layout */
+.cart-item {
+    display: flex;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 20px;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cart-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 8px;
+}
+
+.item-details {
+    flex: 1;
+}
+
+.item-details h2 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.item-details p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.item-details p strong {
+    color: #333;
+}
+
+.cart-item-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item-actions p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.cart-item-actions .quantity {
+    font-size: 16px;
+}
+
+/* Buttons */
+.cart-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.cart-buttons button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 48%;
+}
+
+.cart-buttons button:hover {
+    background-color: #45a049;
+}
+
+.cart-buttons a {
+    text-decoration: none;
+    color: white;
+}
+
+.cart-buttons button:disabled {
+    background-color: #ddd;
+    cursor: not-allowed;
+}
+
+/* Empty cart message */
+.empty-cart-message {
+    text-align: center;
+    font-size: 18px;
+    color: #888;
+    margin-top: 40px;
+}
+/* Buttons container */
+.cart-buttons {
+    display: flex;
+    justify-content: center; /* Center the buttons horizontally */
+    gap: 20px; /* Space between the buttons */
+    margin-top: 30px;
+}
+
+/* Style for the buttons */
+.cart-buttons button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: auto; /* Let the button width adjust based on the text content */
+    min-width: 150px; /* Ensure a minimum width for the buttons */
+}
+
+.cart-buttons button:hover {
+    background-color: #45a049;
+}
+
+/* Remove the underline from links inside buttons */
+.cart-buttons a {
+    text-decoration: none;
+    color: white;
+}
+
+
+.cart-buttons a {
+    text-decoration: none;
+    color: white;
+}
